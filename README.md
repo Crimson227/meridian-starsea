@@ -59,7 +59,7 @@
 
 1. 打开 **[Mac 下载页](https://github.com/Crimson227/meridian-starsea/releases/latest)**。
 2. 在 **Assets** 中下载 **`Meridian-Starsea-Mac-1.53.zip`**，解压。
-3. 将 **「子午线 · 星海重制版.app」**拖入「应用程序」，双击打开。
+3. 将 <strong>子午线 · 星海重制版.app</strong> 拖入「应用程序」，双击打开。
 
 > 下载游戏请选上面的安装包。GitHub 自动生成的 **Source code (zip / tar.gz)** 是仓库快照，里面没有可运行的游戏。
 
