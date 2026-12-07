@@ -8,11 +8,20 @@
 
 **[下载 Mac 版](https://github.com/Crimson227/meridian-starsea/releases/latest)**　·　[Windows 版](https://github.com/Crimson227/meridian-starsea-windows/releases/latest)　·　[反馈问题](https://github.com/Crimson227/meridian-starsea/issues)
 
-`v1.53`　`macOS 13+`　`Apple Silicon`　`无需账号 · 离线游玩`
+`v1.55`　`macOS 13+`　`Apple Silicon`　`无需账号 · 离线游玩`
 
 ![子午线星海重制版实机标题画面：蓝色星球与金色星环](docs/images/title.jpg)
 
 </div>
+
+## 1.55：换一艘船，再搭一身自己的颜色
+
+- **六种独立舰体。** 星矛、夜鳐、铁城、双子、星环、赤隼，各有不同轮廓与推进器布局。
+- **舰体、配色、弹道独立搭配。** 换色保留舰型，每艘舰体记住自己的配色；商店与整备页都能切换。
+- **配色通过游玩解锁。** 原色加三款配色随舰附送，其余通过主线第 16、40、100、220、460 关及「精准连击」成就解锁。旧版买过的配色继续保留。
+- **新的舰队战场。** 八种编队、48 种敌舰造型，六舰独立受击与残骸演出，连续航迹与推进尾焰。
+
+舰体外观、主炮弹道和典藏装饰仍可单独选购或组合入手，配色不再单独收费。伤害、掉落和战斗结算沿用原有规则。
 
 ## 下一笔金币，花在火力还是装甲？
 
@@ -32,7 +41,7 @@
 
 ### 把一艘小船，慢慢改成自己的主舰
 
-**火力、装甲、校准**是三条主要强化方向，牵动攻击、穿透、生存、出手间隔和暴击。金币有限，先补哪一项，就成了每次停靠时的小算盘。整备界面还提供主炮试射、涂装和弹道切换。
+**火力、装甲、校准**是三条主要强化方向，牵动攻击、穿透、生存、出手间隔和暴击。金币有限，先补哪一项，就成了每次停靠时的小算盘。整备界面还提供主炮试射，以及独立的舰体、配色和弹道切换。
 
 ![整备界面：主舰预览、三类强化、涂装与弹道选项](docs/images/hangar.jpg)
 
@@ -58,17 +67,17 @@
 ## 登舰之前
 
 1. 打开 **[Mac 下载页](https://github.com/Crimson227/meridian-starsea/releases/latest)**。
-2. 在 **Assets** 中下载 **`Meridian-Starsea-Mac-1.53.zip`**，解压。
+2. 在 **Assets** 中下载 **`Meridian-Starsea-Mac-1.55.zip`**，解压。
 3. 将 <strong>子午线 · 星海重制版.app</strong> 拖入「应用程序」，双击打开。
 
 > 下载游戏请选上面的安装包。GitHub 自动生成的 **Source code (zip / tar.gz)** 是仓库快照，里面没有可运行的游戏。
 
 | 项目 | 当前 Mac 版 |
 | --- | --- |
-| 版本 | 1.53 · 构建 58 |
+| 版本 | 1.55 · 构建 60 |
 | 系统 | macOS 13.0 或更新版本 |
 | 芯片 | Apple Silicon（M 系列，arm64） |
-| 下载大小 | 49.4 MB（49,389,380 字节） |
+| 下载大小 | 82.5 MB（82,479,036 字节） |
 | 运行 | 原生 `.app`，无需账号，可离线游玩 |
 
 ## 第一次出航的小提示
@@ -95,7 +104,7 @@
 
 ### 这里公开了什么？
 
-本仓库提供 **Mac 游戏安装包、截图与游玩说明**。可运行的应用在 [Releases](https://github.com/Crimson227/meridian-starsea/releases) 中下载。
+本仓库提供 **Mac 游戏安装包、截图与游玩说明**。可运行的应用在 [Releases](https://github.com/Crimson227/meridian-starsea/releases) 中下载。1.55 安装包内同时附有改动源码覆盖层、更新说明与验收记录。
 
 ### 遇到问题怎么反馈？
 
@@ -106,10 +115,10 @@
 <details>
 <summary><strong>安装包 SHA-256 校验</strong></summary>
 
-文件：`Meridian-Starsea-Mac-1.53.zip`
+文件：`Meridian-Starsea-Mac-1.55.zip`
 
 ```text
-5b97d64cbc66daa9a9a59cc0d255616bff685ef3ce161cce0b8ed191695eeeac
+25cd8908cc5733bafa38c2ad25135d6f06dfb6a424f56543041e981d5f352595
 ```
 
 </details>
